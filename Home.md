@@ -2,3 +2,4 @@ Welcome to the wiki space for the CSI PTA study program at the Aspen Center for 
 
 We will use this space to collect useful information for participants, and to coordinate activities once the program starts. All participants are welcome to edit this wiki. To do that, you first need to [sign up](https://github.com/join) for a free GitHub account, then drop [Michele](mailto:vallis@vallis.org) a quick email with your username, so that he can give you the necessary permissions.
 
+![The Center of Physics garden (© René Rivera)](https://raw.githubusercontent.com/vallis/aspen2015/master/images/AspenPhysicsGarden.jpg)

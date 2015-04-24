@@ -1,1 +1,0 @@
-# Open thread about discussion topics for Aspen

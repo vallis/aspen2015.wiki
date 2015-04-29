@@ -1,5 +1,5 @@
 ### Rutger van Haasteren
-![Rutger van Haasteren](https://raw.githubusercontent.com/vhaasteren/vhaasteren.github.io/master/images/Rutger-small.jpg)
+![Rutger van Haasteren](https://raw.githubusercontent.com/vhaasteren/vhaasteren.github.io/master/images/Rutger-small.jpg =250x)
 Rutger van Haasteren, Einstein postdoctoral fellow, JPL/Caltech
 
 My research focuses on data analysis techniques, specifically targeted at pulsar timing. This includes gravitational-wave detection using an array of pulsars, optimizing pulsar timing (noise) models, and obtaining timing models in general. Other keywords include Bayesian methods, optimization, MCMC, neutron stars.

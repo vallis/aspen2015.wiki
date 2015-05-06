@@ -1,8 +1,37 @@
 ### Stas Babak
+<img src="https://raw.githubusercontent.com/vallis/aspen2015/master/images/StasBabak.jpg" width="200"/>
 
 Stas Babak (AEI Golm) : GR, Gravitational waves data analysis. EPTA member.
 
 I have few ideas which I have started exploring but haven't finished, so I hope to establish several collaborations and complete these projects.
+
+### Joe Romano
+<img src="https://raw.githubusercontent.com/vallis/aspen2015/master/images/JoeRomano.jpg" width="200"/>
+
+Joe Romano, University of Texas at Brownsville
+
+I'm interested in developing data analysis methods to search for stochastic gravitational-wave backgrounds using ground-based or space-based detectors, and pulsar timing arrays.
+ 
+* I'd like to learn more about how fitting to a timing model affects pulsar timing searches, and what's being done to mitigate any associated problems.  
+* I'd like to know how to run a stochastic analysis on *real* timing residual data.
+* I'm also interested in education and outreach demos (using electronic metronomes or the like) that can illustrate how pulsar timing arrays are expected to detect gravitational waves.
+
+### Laura Sampson
+<img src="https://raw.githubusercontent.com/vallis/aspen2015/master/images/LauraSampson.png" width="200"/>
+
+I'm a postdoc at Montana State University, working with Nicolas Yunes - I was also a grad student at MSU, working with Neil Cornish. My dissertation was on testing GR using Bayesian inference and GW detections from LIGO-like detectors, but I am interested in general in model selection problems that can be solved using GW signals from all types of detectors.
+
+As for what I hope to learn in Aspen - I'd really like to get up to speed on the analysis being done with NANOGrav. I want to learn how the current codes and analyses work, so that hopefully I can help to run them and improve them in the future. I would like to discuss directions for using PTA signals to test GR, as well as astrophysical models. My expertise is in this type of model selection, so I should be able to contribute meaningfully to these discussions. 
+### Alberto Sesana
+<img src="https://raw.githubusercontent.com/vallis/aspen2015/master/images/AlbertoSesana.png" width="200"/>
+
+Alberto Sesana, University of Birmingham
+
+Interests: Astrophysics of massive black hole (binaries): formation, dynamics and gravitational waves.
+
+* I'd like to discuss about the astrophysics of nHz GW sources. What are the implication of (upcoming) non detection. What is the likely impact of the environment and eccentricity.
+* I'd like to work on producing realistic signal models (rather than toy models) and have those injected into TOAs to test how (sub)optimal are current search algorithms when it comes to realistic signals.
+* I seek data-analysis expertise that can complement my astrophysical input.
 
 ### Rutger van Haasteren
 <img src="https://raw.githubusercontent.com/vhaasteren/vhaasteren.github.io/master/images/Rutger-small.jpg" width="200">
@@ -16,14 +45,3 @@ In Aspen I hope to collaborate with other participants on pulsar timing related 
 * Optimizing the PTA noise models
 * Finishing the pixel-based paper (Neil!!)
 * Comparing methods between the PTA and Kepler/exoplanet communities
-
-### Alberto Sesana
-<img src="https://raw.githubusercontent.com/vallis/aspen2015/master/images/AlbertoSesana.png" width="200"/>
-
-Alberto Sesana, University of Birmingham
-
-Interests: Astrophysics of massive black hole (binaries): formation, dynamics and gravitational waves.
-
-* I'd like to discuss about the astrophysics of nHz GW sources. What are the implication of (upcoming) non detection. What is the likely impact of the environment and eccentricity.
-* I'd like to work on producing realistic signal models (rather than toy models) and have those injected into TOAs to test how (sub)optimal are current search algorithms when it comes to realistic signals.
-* I seek data-analysis expertise that can complement my astrophysical input.

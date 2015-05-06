@@ -52,3 +52,8 @@ In Aspen I hope to collaborate with other participants on pulsar timing related 
 * Optimizing the PTA noise models
 * Finishing the pixel-based paper (Neil!!)
 * Comparing methods between the PTA and Kepler/exoplanet communities
+
+### Stephen Taylor
+<img src="https://raw.githubusercontent.com/vallis/aspen2015/master/images/StephenTaylor.jpg" width="200">
+
+Stephen Taylor, NASA Postdoctoral Fellow, JPL/Caltech

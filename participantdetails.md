@@ -17,7 +17,7 @@ I'm interested in developing data analysis methods to search for stochastic grav
 * I'm also interested in education and outreach demos (using electronic metronomes or the like) that can illustrate how pulsar timing arrays are expected to detect gravitational waves.
 
 ### Laura Sampson
-<img src="https://raw.githubusercontent.com/vallis/aspen2015/master/images/LauraSampson.png" width="200"/>
+<img src="https://raw.githubusercontent.com/vallis/aspen2015/master/images/LauraSampson.jpg" width="200"/>
 
 I'm a postdoc at Montana State University, working with Nicolas Yunes - I was also a grad student at MSU, working with Neil Cornish. My dissertation was on testing GR using Bayesian inference and GW detections from LIGO-like detectors, but I am interested in general in model selection problems that can be solved using GW signals from all types of detectors.
 

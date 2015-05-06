@@ -5,6 +5,13 @@ Stas Babak (AEI Golm) : GR, Gravitational waves data analysis. EPTA member.
 
 I have few ideas which I have started exploring but haven't finished, so I hope to establish several collaborations and complete these projects.
 
+### Katherine Mack
+<img src="https://raw.githubusercontent.com/vallis/aspen2015/master/images/KatherineMack.jpg" width="200"/>
+
+I’m a postdoctoral fellow at the University of Melbourne working primarily on dark matter particle physics in the context of early structure formation. I also study the epoch of reionization, early universe physics, exotic big bang relics, and high-energy astrophysics.
+
+I’m particularly interested in how PTAs can constrain gravitational wave signals from the early universe and cosmic strings.
+
 ### Joe Romano
 <img src="https://raw.githubusercontent.com/vallis/aspen2015/master/images/JoeRomano.jpg" width="200"/>
 

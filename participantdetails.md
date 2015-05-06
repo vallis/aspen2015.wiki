@@ -64,3 +64,11 @@ While at Aspen I hope to learn about a number of things, including:
 * How signal or noise non-stationarity/-gaussianity modifies our current techniques
 * Optimal ways to extract information about binary environment and eccentricity from stochastic and continuous wave analysis
 * Recovering constraints on the population distribution of the frequency at which binaries transition from environmentally to GW driven
+
+
+### Paul Lasky
+<img src="https://raw.githubusercontent.com/vallis/aspen2015/master/images/PaulLasky.jpg" width="200">
+
+I'm a postdoc at Monash University in Australia, working as part of the PPTA and LIGO.  I work on data analysis for both these projects, but have a particular penchant for gravitational wave source modelling.
+
+I have only recently joined the world of pulsar timing, so I am hoping to develop many new contacts in Aspen, get right up to speed with various PTA data analysis techniques, and understand sources of noise that inhibit gravitational wave detection.  

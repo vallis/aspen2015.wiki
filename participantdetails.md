@@ -57,3 +57,10 @@ In Aspen I hope to collaborate with other participants on pulsar timing related 
 <img src="https://raw.githubusercontent.com/vallis/aspen2015/master/images/StephenTaylor.jpg" width="200">
 
 Stephen Taylor, NASA Postdoctoral Fellow, JPL/Caltech
+
+I'm interested in various aspects of gravitational-wave astrophysics and data analysis. My current focus lies in developing new techniques to model the influence of anisotropic source populations, departures from GR, and galactic environmental couplings, on signals in the PTA band.
+
+While at Aspen I hope to learn about a number of things, including:
+* How signal or noise non-stationarity/-gaussianity modifies our current techniques
+* Optimal ways to extract information about binary environment and eccentricity from stochastic and continuous wave analysis
+* Recovering constraints on the population distribution of the frequency at which binaries transition from environmentally to GW driven

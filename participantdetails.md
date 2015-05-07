@@ -10,6 +10,15 @@ I have few ideas which I have started exploring but haven't finished, so I hope 
 
 Justin Ellis, Einstein postdoctoral fellow, JPL/Caltech
 
+My research is mainly focused on data analysis of pulsar timing data in order to detect and characterize gravitational waves. Most recently, I have worked on new methods of characterizing pulsar timing noise and new analysis methods to gain as much astrophysical insight from our data as possible.
+
+While at aspen I hope to work in the following areas:
+
+* Developing new methods to characterize the SMBHB environment from single GW source detections.
+* Working with more astrophysically minded colleagues to test current detection and characterization codes on realistic GW signals.
+* Solicit feedback from the broader community on what you would want in full pulsar timing data analysis suite.
+* Non-linear Bayesian pulsar timing incorporating reasonable priors
+
 ### Katherine Mack
 <img src="https://raw.githubusercontent.com/vallis/aspen2015/master/images/KatherineMack.jpg" width="200"/>
 

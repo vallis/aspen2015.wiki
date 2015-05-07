@@ -17,7 +17,7 @@ While at aspen I hope to work in the following areas:
 * Developing new methods to characterize the SMBHB environment from single GW source detections.
 * Working with more astrophysically minded colleagues to test current detection and characterization codes on realistic GW signals.
 * Solicit feedback from the broader community on what you would want in full pulsar timing data analysis suite.
-* Non-linear Bayesian pulsar timing incorporating reasonable priors
+* Non-linear Bayesian pulsar timing incorporating physically motivated priors.
 
 ### Katherine Mack
 <img src="https://raw.githubusercontent.com/vallis/aspen2015/master/images/KatherineMack.jpg" width="200"/>

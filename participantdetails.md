@@ -19,6 +19,16 @@ While at aspen I hope to work in the following areas:
 * Solicit feedback from the broader community on what you would want in full pulsar timing data analysis suite.
 * Non-linear Bayesian pulsar timing incorporating physically motivated priors.
 
+### Jonathan Gair
+
+My research covers most aspects of gravitational wave detection, including source modelling, data analysis and scientific exploitation of LIGO, eLISA and pulsar timing arrays for astrophysics, cosmology and fundamental physics. For PTAs I work on data analysis within the EPTA, with a particular focus on mapping anisotropic gravitational wave backgrounds and constraining alternative GW polarisation states. 
+
+In Aspen I’d be interested to discuss
+
+* eccentricity of SMBH black hole binaries - impact on detectability, parameter estimation and implications for astrophysics.
+* impact of timing model fitting on stochastic background detection.
+* under what circumstances does an anisotropic search provide us with greater sensitivity than isotropic searches and continuous wave searches?
+
 ### Katherine Mack
 <img src="https://raw.githubusercontent.com/vallis/aspen2015/master/images/KatherineMack.jpg" width="200"/>
 

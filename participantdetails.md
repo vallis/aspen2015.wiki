@@ -20,7 +20,7 @@ While at aspen I hope to work in the following areas:
 * Non-linear Bayesian pulsar timing incorporating physically motivated priors.
 
 ### Jonathan Gair
-<img src="https://raw.githubusercontent.com/jellis18/jellis18.github.io/master/img/JonathanGair.jpg" width="200"/>
+<img src="https://raw.githubusercontent.com/vallis/aspen2015/master/images/JonathanGair.jpg" width="200"/>
 
 Jonathan Gair, Institute of Astronomy, University of Cambridge
 

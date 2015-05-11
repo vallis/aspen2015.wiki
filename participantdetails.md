@@ -20,6 +20,9 @@ While at aspen I hope to work in the following areas:
 * Non-linear Bayesian pulsar timing incorporating physically motivated priors.
 
 ### Jonathan Gair
+<img src="https://raw.githubusercontent.com/jellis18/jellis18.github.io/master/img/JonathanGair.jpg" width="200"/>
+
+Jonathan Gair, Institute of Astronomy, University of Cambridge
 
 My research covers most aspects of gravitational wave detection, including source modelling, data analysis and scientific exploitation of LIGO, eLISA and pulsar timing arrays for astrophysics, cosmology and fundamental physics. For PTAs I work on data analysis within the EPTA, with a particular focus on mapping anisotropic gravitational wave backgrounds and constraining alternative GW polarisation states. 
 

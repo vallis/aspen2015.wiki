@@ -32,6 +32,14 @@ In Aspen I’d be interested to discuss
 * impact of timing model fitting on stochastic background detection.
 * under what circumstances does an anisotropic search provide us with greater sensitivity than isotropic searches and continuous wave searches?
 
+### John Giblin
+
+<img src="https://raw.githubusercontent.com/vallis/aspen2015/master/images/TomGiblin.jpg" width="200"/>
+
+I'm the "Harvey F. Lodish Development Professor and Associate Professor of Physics" at Kenyon College and have an adjunct appointment at Case Western Reserve University.
+
+I'm a theoretical/computational cosmologist.  I am interested in the non-linear dynamics of cosmological processes and observational consequences---mostly gravitational wave signatures.
+
 ### Katherine Mack
 <img src="https://raw.githubusercontent.com/vallis/aspen2015/master/images/KatherineMack.jpg" width="200"/>
 

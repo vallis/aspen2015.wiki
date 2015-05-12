@@ -39,7 +39,15 @@ I’m a postdoctoral fellow at the University of Melbourne working primarily on 
 
 I’m particularly interested in how PTAs can constrain gravitational wave signals from the early universe and cosmic strings.
 
+### Sean McWilliams
 
+<img src="https://raw.githubusercontent.com/vallis/aspen2015/master/images/SeanMcWilliams.png" width="200"/>
+
+Asst. Prof., West Virginia University.
+
+I study the astrophysics of GW source populations, and model sources ranging from ensembles of weakly emitting binaries to individual evolving sources using perturbative and numerical techniques.  I also study a range of other topics in GW astrophysics, both related and unrelated to PTAs, as well as topics unrelated to GW astrophysics at all, so I'm very open to discussing current interesting topics in GW astrophysics and in theoretical astrophysics more broadly.
+
+I would like to continue and strengthen my interactions with data analysts regarding our effort to incorporate more and better astrophysical information into existing pipelines.  I'd also like to interact with other astrophysical experts and discuss ways to improve the realism of our models while still being able to constrain the degrees of freedom enough to have some hope of learning something from either a detection or the continued nondetection of a stochastic signal or individual sources.
 
 ### Joe Romano
 <img src="https://raw.githubusercontent.com/vallis/aspen2015/master/images/JoeRomano.jpg" width="200"/>

@@ -85,6 +85,19 @@ Interests: Astrophysics of massive black hole (binaries): formation, dynamics an
 * I'd like to work on producing realistic signal models (rather than toy models) and have those injected into TOAs to test how (sub)optimal are current search algorithms when it comes to realistic signals.
 * I seek data-analysis expertise that can complement my astrophysical input.
 
+### Stephen Taylor
+<img src="https://raw.githubusercontent.com/vallis/aspen2015/master/images/StephenTaylor.jpg" width="200">
+
+Stephen Taylor, NASA Postdoctoral Fellow, JPL/Caltech
+
+I'm interested in various aspects of gravitational-wave astrophysics and data analysis. During my PhD I investigated novel techniques to extract cosmological information from LIGO observations. My current focus lies in developing new techniques to model the influence of anisotropic source populations, departures from GR, and galactic environmental couplings, on signals in the PTA band.
+
+While at Aspen I hope to learn about a number of things, including:
+* How signal or noise non-stationarity/-gaussianity modifies our current techniques.
+* Optimal ways to extract information about the environments and eccentricity of supermassive black-hole binaries from stochastic and continuous wave analysis.
+* How do anisotropic background pipelines perform when recovering dominant single sources?
+* Recovering constraints on the population distribution of the frequency at which binaries transition from environmentally to GW driven.
+
 ### Rutger van Haasteren
 <img src="https://raw.githubusercontent.com/vhaasteren/vhaasteren.github.io/master/images/Rutger-small.jpg" width="200">
 
@@ -97,19 +110,6 @@ In Aspen I hope to collaborate with other participants on pulsar timing related 
 * Optimizing the PTA noise models
 * Finishing the pixel-based paper (Neil!!)
 * Comparing methods between the PTA and Kepler/exoplanet communities
-
-### Stephen Taylor
-<img src="https://raw.githubusercontent.com/vallis/aspen2015/master/images/StephenTaylor.jpg" width="200">
-
-Stephen Taylor, NASA Postdoctoral Fellow, JPL/Caltech
-
-I'm interested in various aspects of gravitational-wave astrophysics and data analysis. My current focus lies in developing new techniques to model the influence of anisotropic source populations, departures from GR, and galactic environmental couplings, on signals in the PTA band.
-
-While at Aspen I hope to learn about a number of things, including:
-* How signal or noise non-stationarity/-gaussianity modifies our current techniques
-* Optimal ways to extract information about binary environment and eccentricity from stochastic and continuous wave analysis
-* Recovering constraints on the population distribution of the frequency at which binaries transition from environmentally to GW driven
-
 
 ### Paul Lasky
 <img src="https://raw.githubusercontent.com/vallis/aspen2015/master/images/PaulLasky.jpg" width="200">

@@ -115,7 +115,7 @@ Alberto Sesana, University of Birmingham
 
 Interests: Astrophysics of massive black hole (binaries): formation, dynamics and gravitational waves.
 
-* I'd like to discuss about the astrophysics of nHz GW sources. What are the implication of (upcoming) non detection. What is the likely impact of the environment and eccentricity.
+* I'd like to discuss about the astrophysics of nHz GW sources. What are the implication of (imminent) non detection. What is the likely impact of the environment and eccentricity.
 * I'd like to work on producing realistic signal models (rather than toy models) and have those injected into TOAs to test how (sub)optimal are current search algorithms when it comes to realistic signals.
 * I seek data-analysis expertise that can complement my astrophysical input.
 

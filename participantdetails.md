@@ -57,6 +57,13 @@ I'm the "Harvey F. Lodish Development Professor and Associate Professor of Physi
 
 I'm a theoretical/computational cosmologist.  I am interested in the non-linear dynamics of cosmological processes and observational consequences---mostly gravitational wave signatures.
 
+### Paul Lasky
+<img src="https://raw.githubusercontent.com/vallis/aspen2015/master/images/PaulLasky.jpg" width="200">
+
+I'm a postdoc at Monash University in Australia, working as part of the PPTA and LIGO.  I work on data analysis for both these projects, but have a particular penchant for gravitational wave source modelling.
+
+I have only recently joined the world of pulsar timing, so I am hoping to develop many new contacts in Aspen, get right up to speed with various PTA data analysis techniques, and understand sources of noise that inhibit gravitational wave detection.  
+
 ### Katherine Mack
 <img src="https://raw.githubusercontent.com/vallis/aspen2015/master/images/KatherineMack.jpg" width="200"/>
 
@@ -99,7 +106,8 @@ I'm interested in developing data analysis methods to search for stochastic grav
 
 I'm a postdoc at Montana State University, working with Nicolas Yunes - I was also a grad student at MSU, working with Neil Cornish. My dissertation was on testing GR using Bayesian inference and GW detections from LIGO-like detectors, but I am interested in general in model selection problems that can be solved using GW signals from all types of detectors.
 
-As for what I hope to learn in Aspen - I'd really like to get up to speed on the analysis being done with NANOGrav. I want to learn how the current codes and analyses work, so that hopefully I can help to run them and improve them in the future. I would like to discuss directions for using PTA signals to test GR, as well as astrophysical models. My expertise is in this type of model selection, so I should be able to contribute meaningfully to these discussions. 
+As for what I hope to learn in Aspen - I'd really like to get up to speed on the analysis being done with NANOGrav. I want to learn how the current codes and analyses work, so that hopefully I can help to run them and improve them in the future. I would like to discuss directions for using PTA signals to test GR, as well as astrophysical models. My expertise is in this type of model selection, so I should be able to contribute meaningfully to these discussions.
+
 ### Alberto Sesana
 <img src="https://raw.githubusercontent.com/vallis/aspen2015/master/images/AlbertoSesana.png" width="200"/>
 
@@ -124,6 +132,15 @@ While at Aspen I hope to learn about a number of things, including:
 * How do anisotropic background pipelines perform when recovering dominant single sources?
 * Recovering constraints on the population distribution of the frequency at which binaries transition from environmentally to GW driven.
 
+### Michele Vallisneri
+<img src="https://raw.githubusercontent.com/vallis/aspen2015/master/images/MicheleVallisneri.jpg" width="200">
+
+Director's fellow, Jet Propulsion Laboratory, and Visiting Associate, Caltech
+
+My research currently focuses on data-analysis techniques for PTA data and on Bayesian inference for a variety of astrophysical problems.
+
+In Aspen I would like to understand the best incremental approaches to use PTA upper limits and eventually detections to characterize SMBH merger rates, SMBH environments, eccentricities, last-parsec issues, etc. I would also like to discuss the interplay of noise modeling and detection confidence. And anything else of interest that comes up, really!
+
 ### Rutger van Haasteren
 <img src="https://raw.githubusercontent.com/vhaasteren/vhaasteren.github.io/master/images/Rutger-small.jpg" width="200">
 
@@ -136,10 +153,3 @@ In Aspen I hope to collaborate with other participants on pulsar timing related 
 * Optimizing the PTA noise models
 * Finishing the pixel-based paper (Neil!!)
 * Comparing methods between the PTA and Kepler/exoplanet communities
-
-### Paul Lasky
-<img src="https://raw.githubusercontent.com/vallis/aspen2015/master/images/PaulLasky.jpg" width="200">
-
-I'm a postdoc at Monash University in Australia, working as part of the PPTA and LIGO.  I work on data analysis for both these projects, but have a particular penchant for gravitational wave source modelling.
-
-I have only recently joined the world of pulsar timing, so I am hoping to develop many new contacts in Aspen, get right up to speed with various PTA data analysis techniques, and understand sources of noise that inhibit gravitational wave detection.  

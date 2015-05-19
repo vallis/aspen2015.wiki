@@ -5,6 +5,23 @@ Stas Babak (AEI Golm) : GR, Gravitational waves data analysis. EPTA member.
 
 I have few ideas which I have started exploring but haven't finished, so I hope to establish several collaborations and complete these projects.
 
+### Jeandrew Brink
+<img src="https://raw.githubusercontent.com/vallis/aspen2015/master/images/JeandrewBrink.jpg" width="200"/>
+
+I am a senior lecturer at Stellenbosch University, South Africa.
+I'm interested in orbital strong field tests of GR, both in the
+extreme mass ratio regime around Sgr A* and in NS-? binaries.
+Currently looking at incorporating higher PN effects and/or using
+perturbation theory in the timing model to determine the quadrupole
+moment.
+
+I'm increasingly getting involved in MeerKAT and would welcome suggestions
+of meaningful projects to do during the commissioning phase before the
+large survey projects start. MeerKAT can be sub-arrayed allowing the concurrent
+measurement of TOAs from different pulsars. I was wondering whether
+anything could be gained by a simultaneous analysis of the data for a number
+of pulsars rather than merely treating each sub-array observation in parallel.
+
 ### Justin Ellis
 <img src="https://raw.githubusercontent.com/jellis18/jellis18.github.io/master/img/ellis-4.jpg" width="200"/>
 
@@ -56,6 +73,15 @@ Asst. Prof., West Virginia University.
 I study the astrophysics of GW source populations, and model sources ranging from ensembles of weakly emitting binaries to individual evolving sources using perturbative and numerical techniques.  I also study a range of other topics in GW astrophysics, both related and unrelated to PTAs, as well as topics unrelated to GW astrophysics at all, so I'm very open to discussing current interesting topics in GW astrophysics and in theoretical astrophysics more broadly.
 
 I would like to continue and strengthen my interactions with data analysts regarding our effort to incorporate more and better astrophysical information into existing pipelines.  I'd also like to interact with other astrophysical experts and discuss ways to improve the realism of our models while still being able to constrain the degrees of freedom enough to have some hope of learning something from either a detection or the continued nondetection of a stochastic signal or individual sources.
+
+### Chiara Mingarelli
+<img src="https://raw.githubusercontent.com/vallis/aspen2015/master/images/ChiaraMingarelli.jpg" width="200"/>
+
+I am a Marie Curie Fellow at Caltech and the Max Planck Institute for Radio Astronomy. My main interests are low-frequency stochastic GW background characterization, and nanohertz GW source modeling.
+
+At Aspen I’d like to work on a GW host identification project, using galaxy catalogues to identify potential resolvable GW sources, and eventually to build up a stochastic background which has spatial information (relevant for anisotropic searches). My approach to constructing a synthetic map of the GW background starts with infrared galaxy catalogues, as they are substantially less affected by extinction than their optical counterparts. Moreover, the late-type populations of elliptical galaxies and bulges, which can result from mergers, are relatively well traced in the infrared. Thus, my approach will focus on systems that are likely to have resulted from mergers, potentially including recent ones, which distinguishes this project from much of the other work that has focused on finding pre-merger systems.
+
+I would like to talk with astrophysicists who have experience working with large surveys, galaxy catalogs, etc.. as well as with people who have expertise source modeling. 
 
 ### Joe Romano
 <img src="https://raw.githubusercontent.com/vallis/aspen2015/master/images/JoeRomano.jpg" width="200"/>

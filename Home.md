@@ -6,9 +6,10 @@ More generally, the [aspen2015](https://github.com/vallis/aspen2015) GitHub proj
 
 A few useful things:
 
+* **New**: preliminary scientific [[program|scientificprogram]].
+
 * The updated [proposal](https://github.com/vallis/aspen2015/blob/master/proposal.md) for this program.
 * A [list of participants](https://github.com/vallis/aspen2015/blob/master/participants.txt) with e-mails and participation dates.
-* A first [[discussion page|DiscussionTopics]] about topics that participants would like to address in Aspen.
 * Everything related to [[family and kids|familykids]] that are accompanying participants
 * Participant [[details|participantdetails]], including a short description of research topics and interests.
 

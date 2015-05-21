@@ -1,4 +1,4 @@
-## CSI-PTA study program, Aspen Center for Physics, May 25-June 21, 2015
+CSI-PTA study program, Aspen Center for Physics, May 25-June 21, 2015
 
 ### Meetings every week:
 

@@ -90,6 +90,15 @@ At Aspen I’d like to work on a GW host identification project, using galaxy ca
 
 I would like to talk with astrophysicists who have experience working with large surveys, galaxy catalogs, etc.. as well as with people who have expertise source modeling. 
 
+### David Nice
+<img src="https://raw.githubusercontent.com/vallis/aspen2015/master/images/DavidNice.jpg" width="200"/>
+
+Associate Professor, Lafayette College, Easton, PA, USA
+
+I am an observational radio astronomer whose primary interest is pulsar timing for a variety of purposes, many of which are complementary to PTAs -- relativistic binary analysis (for neutron star mass measurements and gravity experiments), neutron star kinematics, etc. -- as well as gravitational wave detection itself.  I am involved with much of the data collection for the NANOGrav consortium.  I have been the point person for the classic "tempo" code in recent years.
+
+I want to strengthen ties between the PTA community and those of us who take the data and do classical timing analysis.  I am particularly interested in ways in which classical timing applications (e.g., binary timing) can be improved using novel techniques (e.g., new noise models, deeper use of Bayesian analysis, etc.  I am also interested in any ideas about how observational pulsar timing programs for gravitational wave detection should be refined in order to optimize sensitivity.
+
 ### Joe Romano
 <img src="https://raw.githubusercontent.com/vallis/aspen2015/master/images/JoeRomano.jpg" width="200"/>
 
